@@ -17,30 +17,12 @@
 <body>
 <div class="review-wrap">
   <div class="review-card">
-    <div class="dot">W</div>
+    <img src="images/logo.png" alt="Waterloo Food Bar" width="520" height="210" style="width:min(220px,60vw);height:auto;display:block;margin:0 auto 20px;">
     <h1>How was your feed?</h1>
-    <p>Tap a rating below, it only takes a second and it really helps a small local takeaway.</p>
-    <div class="star-pick" id="stars">
-      <button data-rating="5" aria-label="5 stars">★</button>
-      <button data-rating="4" aria-label="4 stars">★</button>
-      <button data-rating="3" aria-label="3 stars">★</button>
-      <button data-rating="2" aria-label="2 stars">★</button>
-      <button data-rating="1" aria-label="1 star">★</button>
-    </div>
-    <p class="review-hint">Choose 1 to 5 stars</p>
-    <a class="back-link" href="index.html">Back to Waterloo Food Bar</a>
+    <p>Tell us on Google, it only takes a minute and it really helps a small local takeaway.</p>
+    <a class="btn btn-primary" href="https://search.google.com/local/writereview?placeid=ChIJ7UYkX871MW0R2pSUqVE2O0w">Leave a review on Google</a>
+    <div><a class="back-link" href="index.html">Back to Waterloo Food Bar</a></div>
   </div>
 </div>
-<script>
-  // 4-5 stars Google review; 1-3 private feedback form
-  var GOOGLE_REVIEW_URL = "https://g.page/r/PLACEHOLDER";
-  document.querySelectorAll('#stars button').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var r = parseInt(btn.getAttribute('data-rating'), 10);
-      if (r >= 4) { window.location.href = GOOGLE_REVIEW_URL; }
-      else { window.location.href = 'private.html?rating=' + r; }
-    });
-  });
-</script>
 </body>
 </html>
